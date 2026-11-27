@@ -1,0 +1,2 @@
+# CursoIA
+Semana 1
