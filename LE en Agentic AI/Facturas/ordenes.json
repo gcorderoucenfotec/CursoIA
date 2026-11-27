@@ -1,0 +1,30 @@
+[
+  {
+    "orden_id": "OC100",
+    "fecha": "24-11-30",
+    "proveedor": {
+      "nombre": "Distribuidora XYZ",
+      "identificacion": "12312313"
+    },
+    "detalle": [
+      {
+        "descripcion": "Artículos de oficina",
+        "unidad": "resmas",
+        "cantidad": 3,
+        "precio_unitario": 1000,
+        "monto": 3000
+      }
+    ],
+    "subtotal": 3000,
+    "impuestos": [
+      {
+        "tipo": "IVA",
+        "tarifa": "13%",
+        "monto": 90
+      }
+    ],
+    "total_crc": 3090,
+    "moneda": "CRC",
+    "verificada": true
+  }
+]

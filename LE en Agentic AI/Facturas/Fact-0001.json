@@ -1,0 +1,38 @@
+{
+  "caso_id": "F01",
+  "orden_id": "OC100",
+  "total_crc": 3090,
+  "observacion": "Material de oficina: hojas blancas.",
+  "numero_factura": "121",
+  "fecha_emision": "25-11-2026",
+  "emisor": {
+    "nombre": "Libreria BC",
+    "identificacion": "408000002"
+  },
+  "receptor": {
+    "nombre": "Corderovi",
+    "identificacion": ""
+  },
+  "detalle": [
+    {
+      "descripcion": "Hojas blancas",
+      "unidad": "resmas",
+      "cantidad": 3,
+      "precio_unitario": 1000,
+      "monto": 3000
+    }
+  ],
+  "impuestos": [
+    {
+      "tipo": "IVA",
+      "tarifa": "3%",
+      "monto": 90
+    }
+  ],
+  "subtotal": 3000,
+  "moneda": "Colón costarricense",
+  "condicion_venta": "Contado",
+  "medio_pago": "Tarjeta Debito"
+}
+
+ 
